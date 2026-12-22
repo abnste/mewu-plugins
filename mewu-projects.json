@@ -3,7 +3,7 @@
   "projects": [
     {
       "id": "abnste.agent-connectors",
-      "packageSha256": "f360af6fed5c312878c74ac0f4d961bad6118a2b195192c5db480ea1a418e0fa",
+      "packageSha256": "e9194322e76abac0437dbadbef2c04a09d951a6ba5bbd7a11a0122955d1e8f2e",
       "screenshots": [
         {
           "height": 652,
@@ -13,9 +13,9 @@
           "width": 822
         }
       ],
-      "sourceCommit": "02ed21a8ee66de85872da27bf03e986f82fdcc28",
+      "sourceCommit": "8c0f29ddf9c0a87fa492470b8b97cb05592eb013",
       "sourceRepository": "abnste/mewu-plugin-agent-connectors",
-      "version": "0.1.10"
+      "version": "0.1.11"
     },
     {
       "id": "abnste.hindsight",

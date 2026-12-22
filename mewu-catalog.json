@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "plugins": [
     {
-      "assetName": "agent-connectors-0.1.10.zip",
+      "assetName": "agent-connectors-0.1.11.zip",
       "description": "在原对话条接入 Codex、MiniMax Code、WorkBuddy / CodeBuddy 和 Hermes，并在设置中管理和检测连接。",
       "hostApi": 2,
       "id": "abnste.agent-connectors",
@@ -10,15 +10,15 @@
       "platforms": [
         "any"
       ],
-      "releaseTag": "v0.1.10",
+      "releaseTag": "v0.1.11",
       "repository": "abnste/mewu-plugin-agent-connectors",
-      "sha256": "f360af6fed5c312878c74ac0f4d961bad6118a2b195192c5db480ea1a418e0fa",
-      "size": 58318,
+      "sha256": "e9194322e76abac0437dbadbef2c04a09d951a6ba5bbd7a11a0122955d1e8f2e",
+      "size": 58786,
       "tags": [
         "agents",
         "model-providers"
       ],
-      "version": "0.1.10"
+      "version": "0.1.11"
     },
     {
       "assetName": "hindsight-0.1.4.zip",
